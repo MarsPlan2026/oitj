@@ -1,8 +1,8 @@
 # OI 尖塔 II
 
-:::warning[本文 AI 使用说明]
+本文 AI 使用说明:
+
 本文使用 **GitHub Copilot** 润色。
-:::
 
 **在线体验：** [OI 尖塔 II](https://oitj.netlify.app)  
 **GitHub 仓库：** [MarsPlan2026/oitj](https://github.com/MarsPlan2026/oitj)
